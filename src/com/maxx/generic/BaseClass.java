@@ -19,7 +19,7 @@ public class BaseClass {
 	public static WebDriver driver;
 	public static FileLib f=new FileLib();
 	//good to start
-	
+	// why to start
 	@BeforeTest
 	public void openBrowser() throws IOException {
 		driver=new ChromeDriver();
