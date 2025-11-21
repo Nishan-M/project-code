@@ -18,6 +18,8 @@ import com.maxx.pom.LoginPage;
 public class BaseClass {
 	public static WebDriver driver;
 	public static FileLib f=new FileLib();
+	//good to start
+	
 	@BeforeTest
 	public void openBrowser() throws IOException {
 		driver=new ChromeDriver();
